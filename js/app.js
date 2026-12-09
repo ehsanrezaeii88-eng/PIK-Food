@@ -69,7 +69,7 @@ function vHome(){
     <div class="hero">
       <div class="hero-logo">${ICONS.logo('lg-xl')}</div>
       <h1>سامانه رزرو غذای پرسنل</h1>
-      <p>شرکت پترو ایرانیان کرخه</p>
+      <p>سامانه هوشمند رزرو وعده‌های غذایی</p>
       <div class="hero-tag"><i></i><span>رزرو روزانه و منوی هفته — کلاسر، کمپ یاران، دفتر اهواز، یاران جنوبی، انبار یاران</span><i></i></div>
     </div>
     <form class="card auth-card" id="authForm" novalidate>

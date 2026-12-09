@@ -55,7 +55,7 @@ function render(){
   root.innerHTML=`
   <div class="admin">
     <aside class="a-side" id="aSide">
-      <div class="a-brand">${ICONS.logo('lg-sm')}<div><b>پنل مدیریت</b><span>پترو ایرانیان کرخه</span></div></div>
+      <div class="a-brand">${ICONS.logo('lg-sm')}<div><b>پنل مدیریت PikFood</b><span>سامانه رزرو غذا</span></div></div>
       <nav class="a-nav">${items.map(n=>n.g
         ?`<span class="a-nav-gt">${n.g}</span>`
         :`<button type="button" class="a-item${route===n.id?' on':''}" data-r="${n.id}">${icon(n.ic)}<span>${n.label}</span></button>`).join('')}
