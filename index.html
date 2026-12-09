@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PikFood | سامانه رزرو غذای پرسنل</title>
+<meta name="description" content="سامانه رزرو وعده‌های غذایی پرسنل — PikFood">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="#" id="brandLink">
+        <span class="brand-logo" id="brandLogo"></span>
+        <span class="brand-txt"><b>PikFood</b><small>سامانه رزرو غذای پرسنل</small></span>
+      </a>
+      <nav class="top-actions" id="topActions"></nav>
+    </div>
+  </header>
+  <main id="view"></main>
+  <footer class="site-foot">
+    <span>سامانه رزرو غذای پرسنل — نسخه ۲٫۴</span>
+    <i class="fdot"></i>
+    <span>PikFood</span>
+  </footer>
+</div>
+<div id="adminRoot" hidden></div>
+<div id="modalHost"></div>
+<div id="toastHost"></div>
+<script src="js/jalali.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/store.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/app.js"></script>
+<script>document.getElementById('brandLogo').innerHTML=ICONS.logo('lg-sm');App.init();</script>
+</body>
+</html>
